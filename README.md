@@ -34,7 +34,7 @@ For more experienced users, we **strongly** recommend to learn how to run the en
 * Install the following python packages/dependencies:
     * Install pip env: `pip install pipenv`.
     * Add this address to your system PATH variable: `C:\Users\{your_windows_user}\AppData\Roaming\Python\{your_Python_version}\Scripts` (you can get the exact string to add from the console output when installing pipenv in the previous bullet).
-    * Install mkdocs and its dependencies: `pip install mkdocs mkdocs-material mkdocs-glightbox mkdocs-macros-plugin mkdocs-static-i18n`.
+    * Install mkdocs and its dependencies: `pip install mkdocs mkdocs-material mkdocs-glightbox mkdocs-static-i18n`.
 * Check out your own GitHub repository to a folder on your machine.
 * Open a command line tool (e.g., Windows PowerShell Terminal), navigate to the project folder.
 * Run the command `pipenv run mkdocs serve`.

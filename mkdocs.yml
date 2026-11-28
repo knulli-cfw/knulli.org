@@ -52,7 +52,6 @@ markdown_extensions:
       pygments_lang_class: true
   - pymdownx.inlinehilite
   - pymdownx.snippets
-  - pymdownx.superfences
   - pymdownx.keys
 extra_css:
   - _inc/css/custom.css
@@ -62,38 +61,10 @@ extra:
       link: https://github.com/knulli-cfw/knulli-linux
     - icon: fontawesome/brands/discord 
       link: https://discord.gg/HXPS3DAeeB
-  extra:
-    alternate:
-      - name: English
-        link: /en/ 
-        lang: en
-      - name: Español
-        link: /es/
-        lang: es
-      - name: Deutsch
-        link: /de/
-        lang: de
-      - name: Polski
-        link: /pl/
-        lang: pl
-      - name: Türkçe
-        link: /tr/
-        lang: tr
-      - name: Português do Brasil
-        link: /pt-BR/
-        lang: pt-BR
-      - name: Italiano
-        link: /it/ 
-        lang: it
-      - name: 日本語
-        link: /ja/
-        lang: ja
 plugins:
   - search:
       lang: [en, es, de, pl, tr, it, ja] # Removed pt-BR here to stop the warning
   - glightbox
-  - macros:
-      include_dir: includes
   - i18n:
       docs_structure: suffix
       reconfigure_material: true
@@ -416,6 +387,7 @@ plugins:
                 - Bootロゴ: configure/customization/bootlogo.md
                 - シェーダー : configure/customization/shaders.md
               - SSH: configure/ssh.md
+              - Syncthing: configure/syncthing.md
               - Retroarch:
                 - 操作: configure/retroarch/controls.md
                 - カスタムホットキーショートカット: configure/retroarch/custom-hotkey-shortcuts.md
@@ -436,7 +408,6 @@ plugins:
                 - メジャーアップデート: guides/major-updates.md
                 - パーティショニング: guides/partitioning.md
                 - PortMasterとexFAT: guides/portmaster-and-exfat.md
-                - Syncthing: guides/syncthing.md
                 - ファームウェア展開:
                     - A133: guides/firmware-extraction/A133-firmware-extract.md
                     - H700: guides/firmware-extraction/h700-firmware-extract.md
