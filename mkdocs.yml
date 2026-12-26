@@ -515,6 +515,7 @@ nav:
         - Shaders : configure/customization/shaders.md
       - SSH: configure/ssh.md
       - Syncthing: configure/syncthing.md
+      - Screen Casting: configure/screen-casting.md
       - Retroarch:
         - Controls: configure/retroarch/controls.md
         - Custom Hotkey Shortcuts: configure/retroarch/custom-hotkey-shortcuts.md
